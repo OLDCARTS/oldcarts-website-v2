@@ -29,17 +29,18 @@
     "description": "Operations consulting with a clinician's rigor. OLDCARTS applies an eight-point diagnostic method to small-business operations — process documentation, scorecards, strategic priorities, and systems implementation.",
     "email": "laura.smith@oldcarts.com",
     "telephone": "+1-404-643-3404",
-    "priceRange": "$500 - $5,000",
+    "priceRange": "$500 - $7,500",
     "address": { "@type": "PostalAddress", "addressLocality": "Watkinsville", "addressRegion": "GA", "addressCountry": "US" },
     "geo": { "@type": "GeoCoordinates", "latitude": 33.86, "longitude": -83.41 },
     "areaServed": "Southeastern United States",
     "founder": { "@type": "Person", "name": "Laura Smith", "jobTitle": "Founder & Principal Consultant" },
     "sameAs": ["https://www.oldcartsconsulting.com"],
     "makesOffer": [
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Process Documentation & Mapping" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Business Scorecard Design & Setup" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Strategic Planning & Priorities" } },
-      { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tools & Systems Implementation" } }
+      { "@type": "Offer", "name": "Symptom Check", "price": "0", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "Symptom Check — 90-second self-exam" } },
+      { "@type": "Offer", "name": "Second Opinion", "itemOffered": { "@type": "Service", "name": "Second Opinion on a vendor quote, AI tool or software contract" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": "500", "maxPrice": "950", "priceCurrency": "USD" } },
+      { "@type": "Offer", "name": "The OLDCARTS Exam", "price": "2500", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "The OLDCARTS Exam — symptoms with yearly cost, three ranked fixes, and written AI rules for the office" } },
+      { "@type": "Offer", "name": "Treatment", "itemOffered": { "@type": "Service", "name": "Treatment — one fix installed, with training and a handoff document" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": "1000", "maxPrice": "7500", "priceCurrency": "USD" } },
+      { "@type": "Offer", "name": "Ongoing Care", "itemOffered": { "@type": "Service", "name": "Ongoing Care — monthly vitals, AI tool watch, one call and a capped fix menu" }, "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": "750", "maxPrice": "1500", "priceCurrency": "USD", "unitText": "MONTH" } }
     ]
   }
   </script>
@@ -129,7 +130,7 @@
       <a href="#practitioner" data-menu-link><span class="menu__num">04</span><span class="menu__word">Practitioner</span></a>
       <a href="#consult" data-menu-link><span class="menu__num">05</span><span class="menu__word">Consult</span></a>
       <a href="/laboratory/" data-menu-link><span class="menu__num">06</span><span class="menu__word">Laboratory</span></a>
-      <a href="/exam/" data-menu-link><span class="menu__num">✚</span><span class="menu__word">The Exam</span></a>
+      <a href="/exam/" data-menu-link><span class="menu__num">✚</span><span class="menu__word">Symptom Check</span></a>
       <a href="/guide/" data-menu-link class="menu__guide"><span class="menu__num">✚</span><span class="menu__word">How this site was made</span></a>
     </nav>
     <div class="menu__foot">
@@ -281,7 +282,7 @@
       </div>
       </div>
       <p class="method__exam mono">
-        <a href="/exam/"><span class="tick">✚</span> SELF-EXAMINATION AVAILABLE — RUN THE OLDCARTS EXAM · 90 SECONDS, NO NEEDLE</a>
+        <a href="/exam/"><span class="tick">✚</span> FREE SYMPTOM CHECK — 90 SECONDS, NO NEEDLE</a>
       </p>
     </section>
 
@@ -421,23 +422,29 @@
 
       <div class="dosage">
         <span class="dosage__label mono">ENGAGEMENT DOSAGE</span>
-        <div class="dosage__grid">
+        <div class="dosage__grid dosage__grid--4">
           <div class="dosage__card">
-            <span class="dosage__name">Diagnostic Consult</span>
-            <span class="dosage__price"><em>from</em> $500</span>
-            <span class="dosage__note mono">SINGLE FOCUSED ENGAGEMENT</span>
+            <span class="dosage__name">Second Opinion</span>
+            <span class="dosage__price">$500–$950</span>
+            <span class="dosage__note mono">BEFORE YOU SIGN — AN AI TOOL, AUTOMATION OR SOFTWARE QUOTE. CREDITED TO AN EXAM</span>
           </div>
           <div class="dosage__card dosage__card--featured">
-            <span class="dosage__name">Full Course</span>
-            <span class="dosage__price">$1,500–$5,000</span>
-            <span class="dosage__note mono">4–8 WEEKS, DIAGNOSIS → RECOVERY</span>
+            <span class="dosage__name">The OLDCARTS Exam</span>
+            <span class="dosage__price">$2,500</span>
+            <span class="dosage__note mono">TOP SYMPTOMS WITH YEARLY COST, 3 RANKED FIXES, AND YOUR OFFICE AI RULES. PILOT PRICE $1,000</span>
+          </div>
+          <div class="dosage__card">
+            <span class="dosage__name">Treatment</span>
+            <span class="dosage__price">$1,000–$7,500</span>
+            <span class="dosage__note mono">ONE FIX INSTALLED, WITH TRAINING AND A HANDOFF DOC</span>
           </div>
           <div class="dosage__card">
             <span class="dosage__name">Ongoing Care</span>
-            <span class="dosage__price"><em>from</em> $500<em>/mo</em></span>
-            <span class="dosage__note mono">RETAINER — VITALS MONITORED</span>
+            <span class="dosage__price">$750–$1,500<em>/mo</em></span>
+            <span class="dosage__note mono">MONTHLY VITALS, AI TOOL WATCH, ONE CALL, A CAPPED FIX MENU</span>
           </div>
         </div>
+        <p class="dosage__promise mono">✚ THE SYMPTOM CHECK IS FREE. IF THE EXAM DOESN'T FIND 5× ITS FEE IN YEARLY COST, HALF COMES BACK — AND THE FULL FEE ALWAYS CREDITS TOWARD TREATMENT.</p>
       </div>
     </section>
 
@@ -492,14 +499,14 @@
       <canvas class="consult__canvas" id="consult-canvas" aria-hidden="true"></canvas>
       <div class="consult__content">
         <span class="section-head__num mono">05 — INTAKE IS OPEN</span>
-        <p class="consult__status mono"><i class="consult__blink"></i> STATUS: ACCEPTING NEW CLIENTS — RESPONSE WITHIN 24H</p>
+        <p class="consult__status mono"><i class="consult__blink"></i> STATUS: BOOKING SPRING 2027 PILOT EXAMS — RESPONSE WITHIN 24H</p>
         <h2 class="consult__title" data-split-lines>
           Begin the<br/><em>consultation.</em>
         </h2>
         <p class="consult__sub">A first conversation costs nothing and treats one symptom immediately: <em>not knowing where to start.</em></p>
         <div class="consult__actions">
           <a class="btn btn--solid btn--lg" href="https://42d2r2.share-na2.hsforms.com/2s15tRe__RT--VctTiMbp8Q" data-magnetic>Start the consultation</a>
-          <a class="btn btn--ghost btn--lg" href="/exam/" data-magnetic>Run the 90-second exam first</a>
+          <a class="btn btn--ghost btn--lg" href="/exam/" data-magnetic>Run the free 90-second symptom check first</a>
         </div>
         <p class="consult__geo mono">SERVING THE SOUTHEAST FROM WATKINSVILLE, GEORGIA — ON-SITE &amp; REMOTE</p>
       </div>
@@ -533,7 +540,7 @@
         <a href="#practitioner">Practitioner</a>
         <a href="#consult">Consult</a>
         <a href="/laboratory/">Laboratory</a>
-        <a href="/exam/">The Exam</a>
+        <a href="/exam/">Symptom Check</a>
         <a href="/guide/">Site Guide</a>
       </nav>
     </div>
