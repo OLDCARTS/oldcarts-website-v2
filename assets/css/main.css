@@ -784,7 +784,10 @@ section { padding: clamp(6rem, 12vh, 10rem) var(--gutter); position: relative; }
 .dosage__price { font-family: var(--font-display); font-size: clamp(1.7rem, 2.6vw, 2.3rem); font-weight: 320; letter-spacing: -0.02em; color: var(--bone); }
 .dosage__price em { font-size: .5em; color: var(--bone-dim); font-style: italic; }
 .dosage__note { color: var(--bone-dim); font-size: .58rem; letter-spacing: .16em; margin-top: auto; }
-@media (max-width: 800px) { .dosage__grid { grid-template-columns: 1fr; } }
+.dosage__grid--4 { grid-template-columns: repeat(4, 1fr); }
+.dosage__promise { color: var(--bone-dim); font-size: .62rem; letter-spacing: .14em; line-height: 1.7; margin-top: 1.25rem; max-width: 70ch; }
+@media (max-width: 1100px) { .dosage__grid--4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 800px) { .dosage__grid, .dosage__grid--4 { grid-template-columns: 1fr; } }
 
 /* ═══════════════════════════════════════════════════════════
    04 — PRACTITIONER
