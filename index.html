@@ -29,7 +29,6 @@
     "description": "Operations consulting with a clinician's rigor. OLDCARTS applies an eight-point diagnostic method to small-business operations — process documentation, scorecards, strategic priorities, and systems implementation.",
     "email": "laura.smith@oldcarts.com",
     "telephone": "+1-404-643-3404",
-    "priceRange": "$500 - $7,500",
     "address": { "@type": "PostalAddress", "addressLocality": "Watkinsville", "addressRegion": "GA", "addressCountry": "US" },
     "geo": { "@type": "GeoCoordinates", "latitude": 33.86, "longitude": -83.41 },
     "areaServed": "Southeastern United States",
@@ -37,10 +36,10 @@
     "sameAs": ["https://www.oldcartsconsulting.com"],
     "makesOffer": [
       { "@type": "Offer", "name": "Symptom Check", "price": "0", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "Symptom Check — 90-second self-exam" } },
-      { "@type": "Offer", "name": "Second Opinion", "itemOffered": { "@type": "Service", "name": "Second Opinion on a vendor quote, AI tool or software contract" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": "500", "maxPrice": "950", "priceCurrency": "USD" } },
-      { "@type": "Offer", "name": "The OLDCARTS Exam", "price": "2500", "priceCurrency": "USD", "itemOffered": { "@type": "Service", "name": "The OLDCARTS Exam — symptoms with yearly cost, three ranked fixes, and written AI rules for the office" } },
-      { "@type": "Offer", "name": "Treatment", "itemOffered": { "@type": "Service", "name": "Treatment — one fix installed, with training and a handoff document" }, "priceSpecification": { "@type": "PriceSpecification", "minPrice": "1000", "maxPrice": "7500", "priceCurrency": "USD" } },
-      { "@type": "Offer", "name": "Ongoing Care", "itemOffered": { "@type": "Service", "name": "Ongoing Care — monthly vitals, AI tool watch, one call and a capped fix menu" }, "priceSpecification": { "@type": "UnitPriceSpecification", "minPrice": "750", "maxPrice": "1500", "priceCurrency": "USD", "unitText": "MONTH" } }
+      { "@type": "Offer", "name": "Second Opinion", "itemOffered": { "@type": "Service", "name": "Second Opinion on a vendor quote, AI tool or software contract" } },
+      { "@type": "Offer", "name": "The OLDCARTS Exam", "itemOffered": { "@type": "Service", "name": "The OLDCARTS Exam — symptoms with yearly cost, three ranked fixes, and written AI rules for the office" } },
+      { "@type": "Offer", "name": "Treatment", "itemOffered": { "@type": "Service", "name": "Treatment — one fix installed, with training and a handoff document" } },
+      { "@type": "Offer", "name": "Ongoing Care", "itemOffered": { "@type": "Service", "name": "Ongoing Care — monthly vitals, AI tool watch, one call and a capped fix menu" } }
     ]
   }
   </script>
@@ -421,30 +420,51 @@
       </div>
 
       <div class="dosage">
-        <span class="dosage__label mono">ENGAGEMENT DOSAGE</span>
+        <span class="dosage__label mono">ENGAGEMENT DOSAGE — NO PRICE LIST, PRESCRIBED AFTER INTAKE</span>
+        <ol class="dosage__path">
+          <li class="dosage__step">
+            <span class="dosage__step-num mono">01 · FREE</span>
+            <span class="dosage__step-name">Chart your symptoms</span>
+            <span class="dosage__step-note">A four-minute intake form. Laura reads every one personally. Not sure yet? Run the <a href="/exam/">90-second Symptom Check</a> first.</span>
+          </li>
+          <li class="dosage__step">
+            <span class="dosage__step-num mono">02 · FREE</span>
+            <span class="dosage__step-name">Talk it through</span>
+            <span class="dosage__step-note">A follow-up call about what you wrote: where it hurts most, and what is worth fixing first.</span>
+          </li>
+          <li class="dosage__step">
+            <span class="dosage__step-num mono">03 · IN WRITING</span>
+            <span class="dosage__step-name">Your quote</span>
+            <span class="dosage__step-note">The package that fits your office, sized to the problem. No menu, no surprise line items.</span>
+          </li>
+        </ol>
         <div class="dosage__grid dosage__grid--4">
           <div class="dosage__card">
             <span class="dosage__name">Second Opinion</span>
-            <span class="dosage__price">$500–$950</span>
-            <span class="dosage__note mono">BEFORE YOU SIGN — AN AI TOOL, AUTOMATION OR SOFTWARE QUOTE. CREDITED TO AN EXAM</span>
+            <span class="dosage__when">Before you sign</span>
+            <span class="dosage__note mono">AN INDEPENDENT READ ON AN AI TOOL, AUTOMATION OR SOFTWARE QUOTE. CREDITED TO AN EXAM</span>
           </div>
           <div class="dosage__card dosage__card--featured">
             <span class="dosage__name">The OLDCARTS Exam</span>
-            <span class="dosage__price">$2,500</span>
-            <span class="dosage__note mono">TOP SYMPTOMS WITH YEARLY COST, 3 RANKED FIXES, AND YOUR OFFICE AI RULES. PILOT PRICE $1,000</span>
+            <span class="dosage__when">When it hurts, but you can't say where</span>
+            <span class="dosage__note mono">YOUR TOP SYMPTOMS WITH WHAT THEY COST EACH YEAR, 3 RANKED FIXES, AND YOUR OFFICE AI RULES</span>
           </div>
           <div class="dosage__card">
             <span class="dosage__name">Treatment</span>
-            <span class="dosage__price">$1,000–$7,500</span>
-            <span class="dosage__note mono">ONE FIX INSTALLED, WITH TRAINING AND A HANDOFF DOC</span>
+            <span class="dosage__when">When you know the fix</span>
+            <span class="dosage__note mono">ONE FIX INSTALLED, WITH TRAINING AND A HANDOFF DOC YOUR TEAM KEEPS</span>
           </div>
           <div class="dosage__card">
             <span class="dosage__name">Ongoing Care</span>
-            <span class="dosage__price">$750–$1,500<em>/mo</em></span>
+            <span class="dosage__when">After treatment</span>
             <span class="dosage__note mono">MONTHLY VITALS, AI TOOL WATCH, ONE CALL, A CAPPED FIX MENU</span>
           </div>
         </div>
-        <p class="dosage__promise mono">✚ THE SYMPTOM CHECK IS FREE. IF THE EXAM DOESN'T FIND 5× ITS FEE IN YEARLY COST, HALF COMES BACK — AND THE FULL FEE ALWAYS CREDITS TOWARD TREATMENT.</p>
+        <p class="dosage__promise mono">✚ INTAKE AND THE FOLLOW-UP CALL ARE FREE. EVERY ENGAGEMENT IS QUOTED IN WRITING AFTER THAT CALL, SO YOU ONLY PAY FOR WHAT YOUR OFFICE NEEDS.</p>
+        <div class="dosage__actions">
+          <a class="btn btn--solid" href="https://tally.so/r/EqXdyo" data-magnetic>Chart your symptoms</a>
+          <a class="btn btn--ghost" href="/exam/" data-magnetic>Run the 90-second Symptom Check</a>
+        </div>
       </div>
     </section>
 

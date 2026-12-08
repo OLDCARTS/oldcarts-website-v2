@@ -279,7 +279,7 @@
         ${d.secondary ? `<h3>DIFFERENTIAL — ALSO OBSERVED</h3><p>Early signs of <strong>${d.secondary.name}</strong>. Worth monitoring; often resolves once the primary condition is treated.</p>` : ''}
         <h3>RECOMMENDED COURSE OF CARE</h3>
         <p class="ex-report__rx"><strong>${d.primary.rx}.</strong> ${d.primary.rxDetail}</p>
-        <p class="ex-report__next">Next step: the full OLDCARTS Exam charts your top symptoms with their yearly cost, ranks three fixes, and writes your office's AI rules. $2,500, pilot price $1,000.</p>
+        <p class="ex-report__next">Next step: chart your symptoms in the four-minute intake form. Laura reads it personally, then you talk it through on a free follow-up call and get a written quote for the package that fits.</p>
         <div class="ex-report__foot">
           THIS EXAMINATION IS EDUCATIONAL, NOT A SUBSTITUTE FOR PROFESSIONAL CONSULTATION.<br/>
           FORTUNATELY, WE KNOW A PRACTITIONER — LAURA SMITH · WATKINSVILLE, GA
