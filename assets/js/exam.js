@@ -1,5 +1,5 @@
 /* ═══════════════════════════════════════════════════════════
-   THE OLDCARTS SYMPTOM CHECK — an educational diagnosis in 90 seconds.
+   THE OLDCARTS QUICK CHECK — an educational diagnosis in 90 seconds.
    Eight questions score five hidden dimensions; the top one
    becomes the visitor's (playful) condition, mapped to a real
    treatment protocol. Answers never leave the browser.
@@ -207,8 +207,8 @@
 
   function introHTML() {
     return `
-      <span class="ex-kicker">✚ FREE SYMPTOM CHECK — EDUCATIONAL · PAINLESS · 90 SECONDS</span>
-      <h1 class="ex-title">The OLDCARTS <em>Symptom Check.</em></h1>
+      <span class="ex-kicker">✚ FREE QUICK CHECK — EDUCATIONAL · PAINLESS · 90 SECONDS</span>
+      <h1 class="ex-title">The OLDCARTS <em>Quick Check.</em></h1>
       <p class="ex-lede">Physicians use eight questions to characterize a symptom before treating it.
       We use the same eight on businesses. Answer honestly — <em>the instrument can tell when you flinch</em> —
       and leave with a findings report, a diagnosis you may have been avoiding, and its treatment.</p>
@@ -279,7 +279,7 @@
         ${d.secondary ? `<h3>DIFFERENTIAL — ALSO OBSERVED</h3><p>Early signs of <strong>${d.secondary.name}</strong>. Worth monitoring; often resolves once the primary condition is treated.</p>` : ''}
         <h3>RECOMMENDED COURSE OF CARE</h3>
         <p class="ex-report__rx"><strong>${d.primary.rx}.</strong> ${d.primary.rxDetail}</p>
-        <p class="ex-report__next">Next step: chart your symptoms in the four-minute intake form. Laura reads it personally, then you talk it through on a free follow-up call and get a written quote for the package that fits.</p>
+        <p class="ex-report__next">Next step: take the full Symptom Check, eight questions in about four minutes. Laura reads it personally, then you talk it through on a free follow-up call and get a written quote for the package that fits.</p>
         <div class="ex-report__foot">
           THIS EXAMINATION IS EDUCATIONAL, NOT A SUBSTITUTE FOR PROFESSIONAL CONSULTATION.<br/>
           FORTUNATELY, WE KNOW A PRACTITIONER — LAURA SMITH · WATKINSVILLE, GA
