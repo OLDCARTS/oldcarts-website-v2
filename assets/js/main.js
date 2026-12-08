@@ -496,7 +496,7 @@ if (!isTouch) {
   const pctx = pcv.getContext('2d');
   const ptag = $('.preview__tag', panel);
   const PW = 600, PH = 400;
-  const TAGS = ['SPECIMEN — WORKFLOW GRAPH', 'SPECIMEN — VITAL SIGNS', 'SPECIMEN — 90-DAY RADAR', 'SPECIMEN — SYSTEM LATTICE'];
+  const TAGS = ['SPECIMEN — WORKFLOW GRAPH', 'SPECIMEN — VITAL SIGNS', 'SPECIMEN — 90-DAY RADAR', 'SPECIMEN — SYSTEM LATTICE', 'SPECIMEN — GUARDRAILS'];
 
   const patterns = [
     /* 0 — workflow graph: drifting nodes, connecting vessels */
@@ -618,7 +618,7 @@ if (!isTouch) {
 
   function loopPreview() {
     const t = performance.now() / 1000;
-    patterns[currentPattern](t);
+    patterns[currentPattern % patterns.length](t);
     ppos.x += (ptarget.x - ppos.x) * 0.13;
     ppos.y += (ptarget.y - ppos.y) * 0.13;
     panel.style.transform = `translate(${ppos.x + 26}px, ${ppos.y - 100}px)`;
@@ -632,7 +632,7 @@ if (!isTouch) {
       ppos.x = e.clientX; ppos.y = e.clientY;
       panel.classList.add('is-visible');
       if (!previewRaf && !reducedMotion) loopPreview();
-      else if (reducedMotion) patterns[i](0);
+      else if (reducedMotion) patterns[i % patterns.length](0);
     });
     p.addEventListener('pointermove', (e) => {
       ptarget.x = e.clientX; ptarget.y = e.clientY;

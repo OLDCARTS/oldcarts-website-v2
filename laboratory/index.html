@@ -4,10 +4,10 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>OLDCARTS Laboratory — Public Experiments in Autonomous AI</title>
-  <meta name="description" content="The research wing of OLDCARTS Consulting: public, governed experiments in autonomous AI. Experiment 002 — DAIODA — is live: a license-verified catalog of open-source AI, researched, written, designed, and built autonomously by an AI model." />
+  <meta name="description" content="The research wing of OLDCARTS Consulting: public, governed experiments in autonomous AI. Experiment 001 — DAIODA — is live: a license-verified catalog of open-source AI, researched, written, designed, and built autonomously by an AI model." />
   <link rel="canonical" href="https://oldcarts.com/laboratory/" />
   <meta property="og:title" content="OLDCARTS Laboratory — Public Experiments in Autonomous AI" />
-  <meta property="og:description" content="We test governance, autonomy, and transparency on ourselves before we recommend them to anyone. Experiment 002 is live." />
+  <meta property="og:description" content="We test governance, autonomy, and transparency on ourselves before we recommend them to anyone. Experiment 001 is live." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://oldcarts.com/laboratory/" />
   <meta property="og:image" content="https://oldcarts.com/assets/img/og.jpg" />
@@ -268,7 +268,7 @@
     }
     .lab-readlink:hover { color: var(--ink); background: var(--pulse); border-color: var(--pulse); }
 
-    /* experiment 003 — honest in-preparation */
+    /* experiment 002 — honest in-preparation */
     .prep {
       position: relative;
       border: 1px dashed var(--line);
@@ -409,15 +409,15 @@
       </div>
 
       <div class="lab-grid">
-        <!-- EXPERIMENT 002 -->
-        <article class="containment" id="exp-002">
+        <!-- EXPERIMENT 001 -->
+        <article class="containment" id="exp-001">
           <span class="containment__ticks" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
-          <span class="containment__label">EXPERIMENT 002 — CONTAINMENT: OPEN WATER</span>
+          <span class="containment__label">EXPERIMENT 001 — CONTAINMENT: OPEN WATER</span>
 
           <div class="harborcard" id="harborcard">
             <div class="harborcard__head">
               <strong>DAIODA</strong>
-              <span>EXP. 002 · EST. 2026</span>
+              <span>EXP. 001 · EST. 2026</span>
             </div>
             <p class="harborcard__premise">Can an autonomous AI model keep an honest catalog of open-source AI — every license read at the source, in its own words, season after season?</p>
             <table>
@@ -439,9 +439,9 @@
           <span class="containment__sub">THE HARBOR IS THE MODEL'S. THE FRAME IS OURS.</span>
         </article>
 
-        <!-- EXPERIMENT 003 -->
-        <article class="prep" id="exp-003" aria-label="Experiment 003 — in preparation">
-          <span class="prep__num" aria-hidden="true">003</span>
+        <!-- EXPERIMENT 002 -->
+        <article class="prep" id="exp-002" aria-label="Experiment 002 — in preparation">
+          <span class="prep__num" aria-hidden="true">002</span>
           <span class="prep__badge">IN PREPARATION</span>
           <p class="prep__note">DETAILS WHEN IT'S REAL.<br/>NO TEASERS, NO COUNTDOWNS —<br/>THAT'S THE WHOLE POINT OF THIS WING.</p>
         </article>
@@ -478,7 +478,7 @@
   </main>
 
   <footer class="lab-footer">
-    <span>© 2026 OLDCARTS CONSULTING LLC — THE LABORATORY IS OPERATED BY OLDCARTS LTD CO</span>
+    <span>© 2026 OLDCARTS LTD CO DBA OLDCARTS CONSULTING LLC</span>
     <a href="/">OLDCARTS.COM ✚</a>
   </footer>
 
@@ -512,9 +512,9 @@
         }
       });
       /* containment frame drift */
-      gsap.fromTo('#exp-002', { y: 44 }, { y: -4, ease: 'none',
+      gsap.fromTo('#exp-001', { y: 44 }, { y: -4, ease: 'none',
         scrollTrigger: { trigger: '#experiments', start: 'top bottom', end: 'bottom top', scrub: 1 } });
-      gsap.fromTo('#exp-003', { y: 44 }, { y: -4, ease: 'none',
+      gsap.fromTo('#exp-002', { y: 44 }, { y: -4, ease: 'none',
         scrollTrigger: { trigger: '#experiments', start: 'top bottom', end: 'bottom top', scrub: 1 } });
     } else {
       document.querySelectorAll('[data-reveal],[data-split]').forEach(function (el) { el.style.opacity = 1; });
