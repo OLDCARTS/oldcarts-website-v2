@@ -91,7 +91,7 @@
         'Every decision, approval, and password routes through one person — and the single point of failure is the patient reading this report. Capacity is capped at one brain’s bandwidth. Vacations are theoretical. The business doesn’t scale because it can’t: it’s wearing you as its operating system.',
       rx: 'Process Documentation & Mapping',
       rxDetail:
-        'Extract the workflows from the owner’s head, document them where the team already works, and assign ownership at every step — so the business runs on systems, not heroics. Typical course: 4–8 weeks, with a 30-day follow-up to confirm the transplant took.',
+        'Extract the workflows from the owner’s head, document them where the team already works, and assign ownership at every step — so the business runs on systems, not heroics.',
     },
     process: {
       name: 'Acute Process Amnesia',
@@ -99,7 +99,7 @@
         'The business runs on institutional memory and goodwill. Every task is reinvented by whoever catches it, quality depends on who’s on shift, and onboarding is an oral tradition. Nothing is written down because everyone is too busy doing the things nobody wrote down.',
       rx: 'Process Documentation & Mapping',
       rxDetail:
-        'Surface the critical workflows, map them step-by-step with clear ownership, and train the team on a platform they’ll actually use. Typical course: 4–8 weeks — the do-overs stop paying rent almost immediately.',
+        'Surface the critical workflows, map them step-by-step with clear ownership, and train the team on a platform they’ll actually use. The do-overs stop paying rent quickly.',
     },
     measurement: {
       name: 'Vital-Sign Blindness',
@@ -211,9 +211,9 @@
       <h1 class="ex-title">The OLDCARTS <em>Quick Check.</em></h1>
       <p class="ex-lede">Physicians use eight questions to characterize a symptom before treating it.
       We use the same eight on businesses. Answer honestly — <em>the instrument can tell when you flinch</em> —
-      and leave with a findings report, a diagnosis you may have been avoiding, and its treatment.</p>
+      and leave with a findings report and the area most worth a closer look.</p>
       <p class="ex-fine"><i>◉</i> YOUR ANSWERS NEVER LEAVE THIS PAGE — NOTHING IS STORED OR SENT</p>
-      <button class="btn btn--solid btn--lg" data-begin>Begin the examination</button>`;
+      <button class="btn btn--solid btn--lg" data-begin>Begin the Quick Check</button>`;
   }
 
   function questionHTML(i) {
@@ -277,18 +277,18 @@
         <h3>PRESENTATION</h3>
         <p>${d.primary.presentation}</p>
         ${d.secondary ? `<h3>DIFFERENTIAL — ALSO OBSERVED</h3><p>Early signs of <strong>${d.secondary.name}</strong>. Worth monitoring; often resolves once the primary condition is treated.</p>` : ''}
-        <h3>RECOMMENDED COURSE OF CARE</h3>
-        <p class="ex-report__rx"><strong>${d.primary.rx}.</strong> ${d.primary.rxDetail}</p>
+        <h3>WHERE A FIX USUALLY STARTS</h3>
+        <p class="ex-report__rx"><strong>${d.primary.rx}.</strong> ${d.primary.rxDetail} This is a pointer, not a prescription: nothing is prescribed until the full Exam confirms it.</p>
         <p class="ex-report__next">Next step: take the full Symptom Check, eight questions in about four minutes. Laura reads it personally, then you talk it through on a free follow-up call and get a written quote for the package that fits.</p>
         <div class="ex-report__foot">
-          THIS EXAMINATION IS EDUCATIONAL, NOT A SUBSTITUTE FOR PROFESSIONAL CONSULTATION.<br/>
+          THIS QUICK CHECK IS EDUCATIONAL, NOT A SUBSTITUTE FOR PROFESSIONAL CONSULTATION.<br/>
           FORTUNATELY, WE KNOW A PRACTITIONER — LAURA SMITH · WATKINSVILLE, GA
         </div>
       </div>
       <div class="ex-actions">
         <a class="btn btn--solid" href="https://tally.so/r/EqXdyo" data-consult>Begin the real consultation</a>
         <button class="btn btn--ghost" data-copy>Copy my findings</button>
-        <button class="btn btn--ghost" data-retake>Retake the exam</button>
+        <button class="btn btn--ghost" data-retake>Retake the Quick Check</button>
         <span class="ex-copied" id="ex-copied">COPIED ✚</span>
       </div>`;
   }
@@ -348,11 +348,11 @@
     const copy = $('[data-copy]', view);
     if (copy) copy.addEventListener('click', () => {
       const d = diagnose();
-      const txt = `MY OLDCARTS EXAM FINDINGS — oldcarts.com/exam
+      const txt = `MY OLDCARTS QUICK CHECK FINDINGS — oldcarts.com/exam
 Primary diagnosis: ${d.primary.name}
 ${d.chronWord.toLowerCase()} presentation — severity ${d.sevTotal}/10 (${d.sevWord.toLowerCase()})
-Recommended course of care: ${d.primary.rx}
-Run your own exam: https://oldcarts.com/exam/`;
+Where a fix usually starts: ${d.primary.rx}
+Run your own Quick Check: https://oldcarts.com/exam/`;
       navigator.clipboard.writeText(txt).then(() => {
         const c = $('#ex-copied');
         c.classList.add('is-on');

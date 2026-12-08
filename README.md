@@ -40,4 +40,4 @@ Any static host works. On Netlify: *Import from Git → this repo → no build c
 publish directory `.`*
 
 ---
-© 2026 OLDCARTS Consulting LLC · Watkinsville, GA
+© 2026 OLDCARTS LTD CO dba OLDCARTS Consulting LLC · Watkinsville, GA
